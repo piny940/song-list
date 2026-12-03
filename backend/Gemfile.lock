@@ -291,7 +291,7 @@ GEM
       date
       stringio
     public_suffix (6.0.2)
-    puma (7.2.1)
+    puma (7.2.4)
       nio4r (~> 2.0)
     raabro (1.4.0)
     racc (1.8.1)
@@ -498,7 +498,7 @@ DEPENDENCIES
   kaminari (= 1.2.2)
   nokogiri (= 1.19.4)
   pg (= 1.6.3)
-  puma (= 7.2.1)
+  puma (= 7.2.4)
   rack-cors (= 3.0.0)
   rails (= 8.1.4)
   rspec-rails (= 8.0.4)
