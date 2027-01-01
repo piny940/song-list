@@ -98,7 +98,7 @@ GEM
     connection_pool (2.5.5)
     crass (1.0.8)
     date (3.5.1)
-    debug (1.11.1)
+    debug (1.11.2)
       irb (~> 1.10)
       reline (>= 0.3.8)
     declarative (0.0.20)
@@ -482,7 +482,7 @@ PLATFORMS
 DEPENDENCIES
   bootsnap (= 1.26.1)
   capybara (= 3.40.0)
-  debug (= 1.11.1)
+  debug (= 1.11.2)
   devise (= 4.9.4)
   devise-i18n (= 1.15.0)
   dotenv-rails (= 3.2.0)
